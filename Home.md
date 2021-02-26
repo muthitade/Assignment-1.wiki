@@ -23,7 +23,7 @@
 8.กด Install  
 [[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins8.jpg|width=200px]]  
   
-9.รอ jenkins ติดตั้ง
+9.รอ jenkins ติดตั้ง  
 [[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins9.jpg|width=200px]]  
   
 10.กด finish  
@@ -35,7 +35,7 @@
 12.เลือกติดตั้ง Install suggested plugin  
 [[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins12.jpg|width=200px]]  
   
-13.รอติดตั้ง plugin  
+13.รอติดตั้ง plugin จากนั้นใส่ข้อมูลส่วนตัวตามขั้นตอน  
 [[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins13.jpg|width=200px]]  
   
 14.กด save and finish  
@@ -45,21 +45,35 @@
 [[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins15.jpg|width=200px]]  
   
 16.เข้ามาที่หน้าเว็บ jenkins  
-[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins16.jpg|width=200px]]  
+[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins16.JPG|width=200px]]  
   
 ขั้นตอนการ Pull code จาก GitHub ด้วย jenkins    
-17.เข้าไป download plugin "Github pull request builder" 
-[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins17.jpg|width=200px]]  
+1.เข้าไป download plugin "Github pull request builder"  
+[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins17.JPG|width=200px]]  
   
-18.เมื่อ download plugin เสร็จแล้ว ให้เข้าไปตั้งค่า Job ใน Jenkins โดยใน General ให้เลือก Github project และใส่ link repository ของตนเอง  
-[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins18.jpg|width=200px]]  
+2.เมื่อ download plugin เสร็จแล้ว ให้เข้าไปตั้งค่า Job ใน Jenkins โดยใน General ให้เลือก Github project และใส่ link repository ของตนเอง  
+[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins18.JPG|width=200px]]  
   
-19.ตรง source code manager ให้กรอกข้อมูลและเพิ่ม credencial
-[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins20.jpg|width=200px]]  
+3.ตรง source code manager ให้กรอกข้อมูลและเพิ่ม credencial  
+[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins20.JPG|width=200px]]  
   
-20.ใส่ username และ password ลงไปในช่อง  
-[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins19.jpg|width=200px]]  
+4.ใส่ username และ password ลงไปในช่อง  
+[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins19.JPG|width=200px]]  
   
-21.ตรง build trigger ให้เลือก Github pull request builder
-[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins20.jpg|width=200px]]  
+5.ตรง build trigger ให้เลือก Github pull request builder  
+[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins21.JPG|width=200px]]  
+จากนั้นจะสามารถ pull code จาก Github ได้โดยการ build  
+  
+ขั้นตอนการ Compile code ที่เขียนด้วยภาษาต่างๆ เช่น ภาษา Python  
+1.เข้าไป download plugin "python"   
+[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins22.JPG|width=200px]]  
+  
+2.เมื่อ download แล้วไปที่ Buildแล้วเลื่อก python  
+[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins23.JPG|width=200px]]  
+  
+วิธีทำให้ Jenkins สามารถทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application
+1.เข้าไป download plugin "Robotframework "   
+  
+2.เมื่อ download แล้วไปที่ Buildแล้วเลื่อก window bacth command  
+[[https://github.com/muthitade/Assignment-1/blob/main/image_jenkins/jenkins23.JPG|width=200px]]  
   
